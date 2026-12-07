@@ -29,6 +29,7 @@ jobs:
           name: TouchFreeze-setup
           path: dist/*.exe
           if-no-files-found: error
+          retention-days: 7
 
       - name: Check whether this version is already released
         id: ver
